@@ -1,0 +1,62 @@
+# =========================
+# Python
+# =========================
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.production
+.env.development
+backend/.env
+frontend/.env
+frontend/.env.local
+backend/.brahmo
+# =========================
+# Node / Next.js
+# =========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Python Test Files
+# =========================
+backend/test_connection.py
+backend/test_priya.py
+backend/test_claims.py
+backend/test_rls_status.py
+backend/test_all_users.py
+
+# =========================
+# Temporary Files
+# =========================
+*.swp
+*.swo
